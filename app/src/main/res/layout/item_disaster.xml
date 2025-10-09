@@ -7,17 +7,17 @@
     android:layout_margin="8dp">
 
     <ImageView
-        android:id="@+id/fire"
+        android:id="@+id/icon_disaster"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:layout_margin="8dp"
-        android:src="@drawable/baseline_local_fire_department_24" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
     <LinearLayout
         android:layout_width="0dp"
         android:layout_height="0dp"
         android:orientation="vertical"
         android:gravity="center_vertical"
-        app:layout_constraintStart_toEndOf="@+id/fire"
+        app:layout_constraintStart_toEndOf="@+id/icon_disaster"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent">
