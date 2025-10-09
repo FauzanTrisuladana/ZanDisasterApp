@@ -35,9 +35,9 @@ class DisasterAdapter(private val listDisaster: List<Disaster>, private val onCl
         fun bind(data: Disaster) {
             with(binding) {
                 if (data.disasterType == "Natural")
-                    iconDisaster.setImageResource(R.drawable.baseline_person_24)
-                else
                     iconDisaster.setImageResource(R.drawable.baseline_local_fire_department_24)
+                else
+                    iconDisaster.setImageResource(R.drawable.baseline_person_24)
                 txtDisasterName.text = data.nameDisaster
                 txtDisasterType.text = data.disasterType
                 itemView.setOnClickListener {
